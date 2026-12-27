@@ -158,7 +158,7 @@ function App() {
               GitHub ↗
             </a>
             <a
-              href="https://www.linkedin.com/in/sakshi-choudhary"
+              href="https://www.linkedin.com/in/sakshi-choudhary-096781359"
               target="_blank"
               rel="noreferrer"
             >
